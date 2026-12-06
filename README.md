@@ -53,7 +53,16 @@ Design choices:
 - The time dimension is at day level, so it stays small.
 - `AgeGroup` is calculated from date of birth during the ETL step.
 
-![Data warehouse ERD](images/dw-erd.png)
+## Database Design
+
+### OLTP Database ERD
+![OLTP ERD](images/oltp-erd.png)
+
+### Data Warehouse Star Schema
+![Data Warehouse ERD](images/dw-erd.png)
+
+### Data Warehouse Physical Schema
+![Data Warehouse Schema](images/dw-schema.png)
 
 ## Data Cleaning (OLTP)
 
