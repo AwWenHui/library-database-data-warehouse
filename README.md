@@ -2,9 +2,9 @@
 
 A data engineering project that builds a data warehouse for a library loan system. The project cleans raw library data, loads it into a relational (OLTP) database, designs a star schema data warehouse in MySQL, answers business questions with SQL, and stores book data in MongoDB.
 
-**Course:** Data Engineering (ST1501), Diploma in Applied AI & Analytics, Singapore Polytechnic  
+**Course:** Data Engineering, Diploma in Applied AI & Analytics, Singapore Polytechnic  
 **Type:** Group project (3 members) with individual parts  
-**Tools:** MySQL, MongoDB (mongosh), SQL, Python / Excel for data cleaning
+**Tools:** MySQL, MongoDB (mongosh), SQL, Python for data cleaning
 
 ---
 
@@ -92,16 +92,20 @@ I studied how CTEs can simplify complex loan reporting queries. I wrote the same
 ## Repository Files
 
 ```text
-library-data-warehouse/
+library-database-data-warehouse/
+│
 ├── sql/
 │   ├── OLTP_insert.sql
 │   ├── DW_create.sql
 │   ├── DW_insert.sql
 │   └── DW_query.sql
+│
+├── mongo/
+│   └── mongo_queries.js
+│
 ├── cleaning/
-│   └── DENG_CA2_cleaning.ipynb   # Member and Staff cleaning (my part)
-├── images/
-│   └── dw-erd.png
+│   └── DENG CA2.ipynb #Member and staff cleaning
+│
 └── README.md
 ```
 
