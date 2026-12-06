@@ -170,6 +170,9 @@ library-database-data-warehouse/
 │   ├── dw-erd.png
 │   └── dw-schema.png
 │
+├──reports/
+│   └── cte-report.pdf
+│ 
 └── README.md
 ```
 
